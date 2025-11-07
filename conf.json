@@ -1,0 +1,2 @@
+o
+echo '{"app" : "myapp", "replicas" :2}' 
